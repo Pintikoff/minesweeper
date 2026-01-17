@@ -1,0 +1,151 @@
+/** @format */
+
+body {
+    background-color: #1f2122;
+
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.header {
+    color: blue;
+}
+
+.frame {
+    background-color: #464e56;
+
+    border-width: 7px;
+    border-style: solid;
+    border-bottom-color: #1e262e;
+    border-right-color: #1e262e;
+    border-top-color: #788088;
+    border-left-color: #788088;
+    width: fit-content;
+
+    margin: 0 auto;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.field {
+    justify-content: center;
+    display: grid;
+    width: fit-content;
+
+    gap: 1px;
+
+    border-width: 10px;
+    border-style: solid;
+    border-bottom-color: #788088;
+    border-right-color: #788088;
+    border-top-color: #1e262e;
+    border-left-color: #1e262e;
+
+    margin: 0 auto;
+}
+
+.cell {
+    height: 50px;
+    width: 50px;
+
+    background-color: #4c545c;
+
+    color: red;
+
+    font-size: 25px;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+    border-radius: 0px;
+    border-width: 7px;
+    border-top-color: #707880;
+    border-left-color: #707880;
+    border-right-color: #222a32;
+    border-bottom-color: #222a32;
+
+    padding-top: 5px;
+    justify-content: center;
+}
+
+.cell-remove {
+    border: 5px;
+    border-color: #1f2122;
+
+    color: green;
+    font-size: 25px;
+    background-color: #384048;
+}
+
+.cell-bomb {
+    background-color: rgba(0, 0, 0, 0.506);
+    border-top-color: #45494d;
+    border-left-color: #45494d;
+}
+
+.test {
+    display: flex;
+    margin: 0 auto;
+    margin: 10px;
+    height: 55px;
+    background-color: #4c545c;
+
+    border-width: 8px;
+    border-style: solid;
+    border-bottom-color: #788088;
+    border-right-color: #788088;
+    border-top-color: #1e262e;
+    border-left-color: #1e262e;
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.status {
+    background-color: #272b30;
+    width: 250px;
+    height: 40px;
+
+    border-width: 4px;
+    border-style: solid;
+    border-bottom-color: #788088;
+    border-right-color: #788088;
+    border-top-color: #1e262e;
+    border-left-color: #1e262e;
+
+    color: rgb(224, 224, 116);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.seconds,
+.moves {
+    border-width: 4px;
+    border-style: solid;
+    border-bottom-color: #788088;
+    border-right-color: #788088;
+    border-top-color: #1e262e;
+    border-left-color: #1e262e;
+
+    background-color: #272b30;
+    width: 80px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moves {
+    color: #7cc7ff;
+
+    margin-left: 10px;
+}
+
+.seconds {
+    color: #ff7788;
+
+    margin-right: 10px;
+}
